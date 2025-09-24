@@ -1,0 +1,6 @@
+@PruebaPopsy_HostAddress = http://localhost:5276
+
+GET {{PruebaPopsy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
